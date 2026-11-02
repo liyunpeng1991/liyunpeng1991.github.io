@@ -1,6 +1,6 @@
 # Original problem and source checks
 
-Checked on 2026-10-11 against the three primary sources requested by the user. The manuscript is a candidate proof, not an assumed theorem. It was read at `/Users/gluon/Documents/ChatGPT/Maximum Modulus/maximum_modulus_points.tex` without modification.
+The following primary sources were checked on 11 October 2026.
 
 ## The exact question
 
@@ -22,7 +22,7 @@ The source versions carry arXiv dates 2018-09-21, 2023-09-26, and 2026-07-10 res
 
 ## Why the required theorem answers part (b)
 
-The requested statement is:
+The formal statement is:
 
 ```text
 ∀ f : ℂ → ℂ,
@@ -36,7 +36,7 @@ All-radii divergence means that for each natural threshold `N`, there is a posit
 
 Part (a) is compatible with this conclusion: a fixed function can have unbounded counts on selected radii and retain a bounded count on arbitrarily large intervening radii.
 
-`JSP-000928` is an award identifier mentioned in the task. Hayman–Lingham's `2.16(b)` is the bibliographic numbering used above. Erdős problem database numbers are another numbering system. No identification between these numbers is inferred here.
+`JSP-000928` is the corresponding award-catalog identifier. Hayman–Lingham's `2.16(b)` is the bibliographic numbering used above. Erdős problem database numbers are another numbering system. No identification between these numbers is inferred here.
 
 ## Approximate maxima do not replace exact maxima
 

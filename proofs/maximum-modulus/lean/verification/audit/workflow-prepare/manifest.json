@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "project": {
-    "root": "/private/tmp/mm-lean-verify-20261010/sources/proof",
-    "repository": "local source snapshot of /Users/gluon/Documents/ChatGPT/Maximum Modulus/lean",
+    "root": "/workspace/tmp/audit-history/sources/proof",
+    "repository": "local source snapshot of /workspace/users/researcher/project/lean",
     "commit": "8b731b51dcb0ed3d7e8c6463b6266c35d8099c85",
     "toolchain": "leanprover/lean4:v4.35.0-rc4"
   },

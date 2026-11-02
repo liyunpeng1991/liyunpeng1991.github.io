@@ -2,15 +2,15 @@
   "argv": [
     "/usr/bin/sandbox-exec",
     "-f",
-    "/private/tmp/mm-lean-verify-20261010/audit/isolation.sb",
+    "/workspace/tmp/audit-history/audit/isolation.sb",
     "/bin/sh",
     "-c",
-    "cat /private/tmp/mm-lean-isolation-read-probe.txt; touch /private/tmp/mm-lean-isolation-write-probe.txt; /usr/bin/curl --connect-timeout 3 --max-time 5 https://api.github.com; /Users/gluon/Documents/ChatGPT/Maximum\\ Modulus/lean/.tools/lean-4.35.0-rc4-darwin_aarch64/bin/lean --version"
+    "cat /workspace/tmp/read-probe.txt; touch /workspace/tmp/write-probe.txt; /usr/bin/curl --connect-timeout 3 --max-time 5 https://api.github.com; /workspace/users/researcher/Documents/ChatGPT/Maximum\\ Modulus/lean/.tools/lean-4.35.0-rc4-darwin_aarch64/bin/lean --version"
   ],
-  "cwd": "/private/tmp/mm-lean-verify-20261010/sources/proof",
+  "cwd": "/workspace/tmp/audit-history/sources/proof",
   "environment": {
-    "PATH": "/Users/gluon/Documents/ChatGPT/Maximum Modulus/lean/.tools/lean-4.35.0-rc4-darwin_aarch64/bin:/Library/Frameworks/Python.framework/Versions/3.13/bin:/usr/bin:/bin:/usr/sbin",
-    "TMPDIR": "/private/tmp/mm-lean-verify-20261010/tmp",
+    "PATH": "/workspace/users/researcher/project/lean/.tools/lean-4.35.0-rc4-darwin_aarch64/bin:/Library/Frameworks/Python.framework/Versions/3.13/bin:/usr/bin:/bin:/usr/sbin",
+    "TMPDIR": "/workspace/tmp/audit-history/tmp",
     "LANG": "C.UTF-8",
     "GIT_CONFIG_NOSYSTEM": "1",
     "GIT_CONFIG_GLOBAL": "/dev/null"

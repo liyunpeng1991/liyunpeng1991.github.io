@@ -2,18 +2,18 @@
   "argv": [
     "/usr/bin/sandbox-exec",
     "-f",
-    "/private/tmp/mm-lean-verify-20261010/audit/isolation.sb",
+    "/workspace/tmp/audit-history/audit/isolation.sb",
     "python3",
-    "/private/tmp/mm-lean-verify-workflow-20261010/scripts/audit.py",
+    "/workspace/tmp/workflow/scripts/audit.py",
     "preflight",
-    "/private/tmp/mm-lean-verify-20261010/audit/targets.json",
+    "/workspace/tmp/audit-history/audit/targets.json",
     "--out",
-    "/private/tmp/mm-lean-verify-20261010/audit/workflow-preflight"
+    "/workspace/tmp/audit-history/audit/workflow-preflight"
   ],
-  "cwd": "/private/tmp/mm-lean-verify-20261010/sources/proof",
+  "cwd": "/workspace/tmp/audit-history/sources/proof",
   "environment": {
-    "PATH": "/Users/gluon/Documents/ChatGPT/Maximum Modulus/lean/.tools/lean-4.35.0-rc4-darwin_aarch64/bin:/Library/Frameworks/Python.framework/Versions/3.13/bin:/usr/bin:/bin:/usr/sbin",
-    "TMPDIR": "/private/tmp/mm-lean-verify-20261010/tmp",
+    "PATH": "/workspace/users/researcher/project/lean/.tools/lean-4.35.0-rc4-darwin_aarch64/bin:/Library/Frameworks/Python.framework/Versions/3.13/bin:/usr/bin:/bin:/usr/sbin",
+    "TMPDIR": "/workspace/tmp/audit-history/tmp",
     "LANG": "C.UTF-8",
     "GIT_CONFIG_NOSYSTEM": "1",
     "GIT_CONFIG_GLOBAL": "/dev/null"

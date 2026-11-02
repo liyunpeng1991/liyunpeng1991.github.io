@@ -10,7 +10,7 @@ The exact final declaration is [`MaximumModulus.bounded_maxPoints_at_arbitrarily
 
 The bound is chosen before every threshold. Actual maximum-point finiteness is an explicit conclusion. `all_radii_growth_impossible` proves the negative implication, and `finite_maxPoints` proves finiteness on every positive circle.
 
-The proof uses exact finite inverse-root families, distinct-pair counts, and continuation of the closure of the regular high-count targets through finite values, the omitted value, and infinity. It uses the compact sphere and nonconstant product coordinates to force the high-count set to be empty. A countable exceptional set and the maximum envelope then supply good radii. The optional stronger exceptional-radius and sharpness assertions are outside this delivery.
+The proof uses exact finite inverse-root families, distinct-pair counts, and continuation of the closure of the regular high-count targets through finite values, the omitted value, and infinity. It uses the compact sphere and nonconstant product coordinates to force the high-count set to be empty. A countable exceptional set and the maximum envelope then supply good radii. The optional stronger exceptional-radius and sharpness assertions are outside the verified theorem.
 
 ## Exact dependencies
 
@@ -50,4 +50,6 @@ The project is published on [`main`](https://github.com/liyunpeng1991/liyunpeng1
 
 [Fresh verification of publication A](verification/public-commit-report.md) **passed**: the clean project verification, all 43 source checks and 42 project-module kernel replays, all eight target checks, and the exported-proof comparator with all five bundled additional kernels plus Lean default exited 0. The 126 production axiom reports and all eight targets contain only `propext`, `Classical.choice`, and `Quot.sound`. The complete curated fresh commands/logs and post-run source/dependency/tool stability checks are attached. The [historical report](verification/prize-report.md) records successful checks of temporary snapshot `8b731b51dcb0ed3d7e8c6463b6266c35d8099c85` separately.
 
-The 53 production source/config/script files in A remain byte-identical to the verified source. A later evidence publication B updates these READMEs and adds logs without changing that proof input. Original command paths and timestamps are retained to identify the actual execution, not rewritten as a new run. The historical root staging manifest excludes the new README/evidence updates; see the root `PUBLICATION-MANIFEST.json` for their payload hashes.
+The 53 production source/config/script files are unchanged. The evidence copies
+have local paths substituted; see [EVIDENCE.md](../EVIDENCE.md) for the distinction
+between historical artifact digests and checksums of the current public files.

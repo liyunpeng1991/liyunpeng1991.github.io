@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import json,os,pathlib,resource,signal,subprocess,sys,time,datetime
-run=pathlib.Path('/private/tmp/mm-lean-published-20261011')
-tool='/Users/gluon/Documents/ChatGPT/Maximum Modulus/lean/.tools/lean-4.35.0-rc4-darwin_aarch64/bin'
+run=pathlib.Path('/workspace/tmp/audit-public')
+tool='/workspace/users/researcher/project/lean/.tools/lean-4.35.0-rc4-darwin_aarch64/bin'
 label=sys.argv[1]
 command=sys.argv[2:]
 env={'PATH':tool+':/Library/Frameworks/Python.framework/Versions/3.13/bin:/usr/bin:/bin:/usr/sbin','TMPDIR':str(run/'tmp'),'LANG':'C.UTF-8','GIT_CONFIG_NOSYSTEM':'1','GIT_CONFIG_GLOBAL':'/dev/null'}

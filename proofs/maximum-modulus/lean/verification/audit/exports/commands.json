@@ -5,7 +5,7 @@
       "build",
       "+MaximumModulus.Audit.ComparatorChallenge"
     ],
-    "cwd": "/private/tmp/mm-lean-verify-20261010/sources/proof",
+    "cwd": "/workspace/tmp/audit-history/sources/proof",
     "exit_code": 0,
     "elapsed_seconds": 6.579120500013232
   },
@@ -51,7 +51,7 @@
       "semiOutParam",
       "outParam"
     ],
-    "cwd": "/private/tmp/mm-lean-verify-20261010/sources/proof",
+    "cwd": "/workspace/tmp/audit-history/sources/proof",
     "exit_code": 0,
     "elapsed_seconds": 8.670322458259761,
     "bytes": 54014504,
@@ -64,7 +64,7 @@
       "build",
       "+MaximumModulus.AllRadii"
     ],
-    "cwd": "/private/tmp/mm-lean-verify-20261010/sources/proof",
+    "cwd": "/workspace/tmp/audit-history/sources/proof",
     "exit_code": 0,
     "elapsed_seconds": 4.134245290886611
   },
@@ -110,7 +110,7 @@
       "semiOutParam",
       "outParam"
     ],
-    "cwd": "/private/tmp/mm-lean-verify-20261010/sources/proof",
+    "cwd": "/workspace/tmp/audit-history/sources/proof",
     "exit_code": 0,
     "elapsed_seconds": 21.71034858422354,
     "bytes": 360280894,

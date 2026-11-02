@@ -1,7 +1,7 @@
 {
   "scope": "Historical digests only, not fresh checker execution",
   "previous_source_snapshot": "8b731b51dcb0ed3d7e8c6463b6266c35d8099c85",
-  "previous_commands_path": "/private/tmp/mm-lean-verify-20261010/audit/exports/commands.json",
+  "previous_commands_path": "/workspace/tmp/audit-history/audit/exports/commands.json",
   "exports": [
     {
       "module": "MaximumModulus.Audit.ComparatorChallenge",

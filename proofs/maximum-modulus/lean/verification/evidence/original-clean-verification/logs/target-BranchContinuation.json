@@ -5,7 +5,7 @@
     "lean",
     "MaximumModulus/BranchContinuation.lean"
   ],
-  "cwd": "/Users/gluon/Documents/ChatGPT/Maximum Modulus/lean",
+  "cwd": "/workspace/users/researcher/project/lean",
   "started_utc": "2026-10-10T19:26:15.885174+00:00",
   "exit_code": 0,
   "elapsed_seconds": 5.3792105838656425

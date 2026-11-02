@@ -26,7 +26,7 @@
     "Mathlib.Analysis.Calculus.InverseFunctionTheorem.Analytic",
     "Mathlib.Algebra.Polynomial.Roots"
   ],
-  "cwd": "/Users/gluon/Documents/ChatGPT/Maximum Modulus/lean",
+  "cwd": "/workspace/users/researcher/project/lean",
   "started_utc": "2026-10-10T17:46:36.455582+00:00",
   "exit_code": 0,
   "elapsed_seconds": 36.8506103749387

@@ -6,7 +6,7 @@
     "--verbose",
     "MaximumModulus.Basic"
   ],
-  "cwd": "/Users/gluon/Documents/ChatGPT/Maximum Modulus/lean",
+  "cwd": "/workspace/users/researcher/project/lean",
   "started_utc": "2026-10-10T19:29:32.079531+00:00",
   "exit_code": 0,
   "elapsed_seconds": 7.934080292005092

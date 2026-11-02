@@ -19,7 +19,7 @@
     "Mathlib.LinearAlgebra.Complex.FiniteDimensional",
     "Mathlib.Topology.Order.Compact"
   ],
-  "cwd": "/Users/gluon/Documents/ChatGPT/Maximum Modulus/lean",
+  "cwd": "/workspace/users/researcher/project/lean",
   "started_utc": "2026-10-10T17:43:54.688890+00:00",
   "exit_code": 0,
   "elapsed_seconds": 161.78160112490878

@@ -1,8 +1,8 @@
 {
   "snapshot_commit": "8b731b51dcb0ed3d7e8c6463b6266c35d8099c85",
   "snapshot_role": "Temporary local audit commit, not a submitted or published repository revision",
-  "original_project": "/Users/gluon/Documents/ChatGPT/Maximum Modulus/lean",
-  "snapshot_root": "/private/tmp/mm-lean-verify-20261010/sources/proof",
+  "original_project": "/workspace/users/researcher/project/lean",
+  "snapshot_root": "/workspace/tmp/audit-history/sources/proof",
   "created_utc": "2026-10-10T19:25:24.768386+00:00",
   "source_sha256": {
     "CheckAxioms.lean": "4fac820aede4bffa94634b16655a822e52975354a2797c1aa8be3bdde3496afa",

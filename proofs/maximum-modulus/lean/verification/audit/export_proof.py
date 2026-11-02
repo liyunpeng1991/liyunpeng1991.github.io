@@ -5,7 +5,7 @@ import pathlib
 import subprocess
 import time
 
-run = pathlib.Path('/private/tmp/mm-lean-verify-20261010')
+run = pathlib.Path('/workspace/tmp/audit-history')
 root = run / 'sources/proof'
 out = run / 'audit/exports'
 out.mkdir(exist_ok=True)

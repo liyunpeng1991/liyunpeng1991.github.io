@@ -22,7 +22,7 @@
   }
 }
 Traceback (most recent call last):
-  File "/private/tmp/mm-lean-published-20261011/audit/probe_isolation.py", line 17, in <module>
+  File "/workspace/tmp/audit-public/audit/probe_isolation.py", line 17, in <module>
     assert all(v['blocked'] for k,v in tests.items() if k!='trusted-toolchain')
            ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 AssertionError

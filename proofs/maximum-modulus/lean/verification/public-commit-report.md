@@ -1,5 +1,7 @@
 **Overall verdict: Verification passed.**
 
+Published evidence copy: local paths are substituted; see [evidence conventions](../../EVIDENCE.md).
+
 The all-radii maximum-modulus question is fully resolved negatively by the Lean source at the exact public commit `c063e5f83dfa71c97871eabc8b70cf8a8c1e0bc9` of `liyunpeng1991/liyunpeng1991.github.io`. Fresh verification reproduced the unmodified project, checked the independently restated original problem, and rechecked its exported proof with all five bundled additional kernels plus Lean's default kernel. The only permitted proof axioms are `propext`, `Classical.choice`, and `Quot.sound`.
 
 | Required question | Judgment | Decisive evidence |
@@ -9,7 +11,7 @@ The all-radii maximum-modulus question is fully resolved negatively by the Lean 
 | Does it fully solve the original problem? | **Yes** | Cofinal bounded cardinality contradicts divergence on every sufficiently large radius, with a separate infinity-aware bridge. No additional mathematical premise occurs in the final theorem. |
 | Does it meet the Lean completeness requirements for this verification? | **Meets** | No production `sorry`, `admit`, `sorryAx`, custom placeholder axiom, or kernel bypass; 126 audited production declarations and all eight targets report only the three standard foundations. |
 
-This is a direct public-source audit under the [pinned lean-verify skill](https://github.com/TheJustinSunPrize/awards/blob/16877004910734cecca83cc5af0fec2f5a4125b3/skills/lean-verify/SKILL.md). It is not an awards-PR acceptance audit. Awards base/head/catalog pins are **not applicable** to this run. JSP-000928 is a separate catalog identifier associated with the question; no Erdős problem number is substituted. This verdict establishes Lean proof verification, not awards eligibility, editorial acceptance, or payment. Internal semantic review was AI-assisted; it does not assert an independent human referee review.
+This is a direct public-source audit under the [pinned lean-verify skill](https://github.com/TheJustinSunPrize/awards/blob/16877004910734cecca83cc5af0fec2f5a4125b3/skills/lean-verify/SKILL.md). It is not an awards-PR acceptance audit. Awards base/head/catalog pins are **not applicable** to this run. JSP-000928 is a separate catalog identifier associated with the question; no Erdős problem number is substituted. This verdict establishes Lean proof verification, not awards eligibility, editorial acceptance, or payment. The statement review was AI-assisted; it does not assert an independent human referee review.
 
 ## Pinned input and traceability
 
@@ -57,7 +59,7 @@ The current verified scope is the cofinal conclusion. This report does not claim
 
 ## Fresh execution and environment
 
-All proof execution used the tested native macOS isolation runner. The checked working directory was always `/private/tmp/mm-lean-published-20261011/sources/site/proofs/maximum-modulus/lean`. Fetching and trusted preparation were read-only remote/local operations. Public source and pinned workflow were not patched.
+All proof execution used the tested native macOS isolation runner. The checked working directory was always `/workspace/tmp/audit-public/sources/site/proofs/maximum-modulus/lean`. Fetching and trusted preparation were read-only remote/local operations. Public source and pinned workflow were not patched.
 
 | Item | Observed value and evidence |
 | --- | --- |
@@ -153,20 +155,20 @@ Each isolated execution’s argv, cwd, sanitized environment, limits, start UTC,
 To reproduce the production project, check out exact A, enter `proofs/maximum-modulus/lean`, use the exact toolchain and locked dependencies, then run `sh scripts/verify.sh`. The retained audited run's actual local path configuration and command order are:
 
 ```sh
-# Checked cwd: /private/tmp/mm-lean-published-20261011/sources/site/proofs/maximum-modulus/lean
-python3 /private/tmp/mm-lean-published-20261011/audit/run_isolated.py workflow-preflight python3 /private/tmp/mm-lean-verify-workflow-20261010/scripts/audit.py preflight /private/tmp/mm-lean-published-20261011/audit/targets.json --out /private/tmp/mm-lean-published-20261011/audit/workflow-preflight
-python3 /private/tmp/mm-lean-published-20261011/audit/run_isolated.py workflow-prepare python3 /private/tmp/mm-lean-verify-workflow-20261010/scripts/audit.py prepare /private/tmp/mm-lean-published-20261011/audit/targets.json --out /private/tmp/mm-lean-published-20261011/audit/workflow-prepare
-python3 /private/tmp/mm-lean-published-20261011/audit/run_isolated.py project-clean-verification sh scripts/verify.sh
-python3 /private/tmp/mm-lean-published-20261011/audit/run_isolated.py workflow-target-run python3 /private/tmp/mm-lean-verify-workflow-20261010/scripts/audit.py run /private/tmp/mm-lean-published-20261011/audit/targets.json --out /private/tmp/mm-lean-published-20261011/audit/workflow-target-run --lake '/Users/gluon/Documents/ChatGPT/Maximum Modulus/lean/.tools/lean-4.35.0-rc4-darwin_aarch64/bin/lake' --timeout 300
-python3 /private/tmp/mm-lean-published-20261011/audit/run_isolated.py comparator-exports python3 /private/tmp/mm-lean-published-20261011/audit/export_proof.py
-python3 /private/tmp/mm-lean-published-20261011/audit/run_isolated.py comparator-paranoid lake comparator --config /private/tmp/mm-lean-published-20261011/audit/comparator.json --challenge-from-export /private/tmp/mm-lean-published-20261011/audit/exports/challenge.ndjson --solution-from-export /private/tmp/mm-lean-published-20261011/audit/exports/solution.ndjson --paranoid --inadvisably-no-sandbox
-python3 /private/tmp/mm-lean-published-20261011/audit/run_isolated.py completed-results-review python3 /private/tmp/mm-lean-published-20261011/audit/check_completed_results.py
-python3 /private/tmp/mm-lean-published-20261011/audit/run_isolated.py final-state-review python3 /private/tmp/mm-lean-published-20261011/audit/check_completed_results.py
-python3 /private/tmp/mm-lean-published-20261011/audit/run_isolated.py final-state-review-02 python3 /private/tmp/mm-lean-published-20261011/audit/check_completed_results.py
+# Checked cwd: /workspace/tmp/audit-public/sources/site/proofs/maximum-modulus/lean
+python3 /workspace/tmp/audit-public/audit/run_isolated.py workflow-preflight python3 /workspace/tmp/workflow/scripts/audit.py preflight /workspace/tmp/audit-public/audit/targets.json --out /workspace/tmp/audit-public/audit/workflow-preflight
+python3 /workspace/tmp/audit-public/audit/run_isolated.py workflow-prepare python3 /workspace/tmp/workflow/scripts/audit.py prepare /workspace/tmp/audit-public/audit/targets.json --out /workspace/tmp/audit-public/audit/workflow-prepare
+python3 /workspace/tmp/audit-public/audit/run_isolated.py project-clean-verification sh scripts/verify.sh
+python3 /workspace/tmp/audit-public/audit/run_isolated.py workflow-target-run python3 /workspace/tmp/workflow/scripts/audit.py run /workspace/tmp/audit-public/audit/targets.json --out /workspace/tmp/audit-public/audit/workflow-target-run --lake '/workspace/users/researcher/project/lean/.tools/lean-4.35.0-rc4-darwin_aarch64/bin/lake' --timeout 300
+python3 /workspace/tmp/audit-public/audit/run_isolated.py comparator-exports python3 /workspace/tmp/audit-public/audit/export_proof.py
+python3 /workspace/tmp/audit-public/audit/run_isolated.py comparator-paranoid lake comparator --config /workspace/tmp/audit-public/audit/comparator.json --challenge-from-export /workspace/tmp/audit-public/audit/exports/challenge.ndjson --solution-from-export /workspace/tmp/audit-public/audit/exports/solution.ndjson --paranoid --inadvisably-no-sandbox
+python3 /workspace/tmp/audit-public/audit/run_isolated.py completed-results-review python3 /workspace/tmp/audit-public/audit/check_completed_results.py
+python3 /workspace/tmp/audit-public/audit/run_isolated.py final-state-review python3 /workspace/tmp/audit-public/audit/check_completed_results.py
+python3 /workspace/tmp/audit-public/audit/run_isolated.py final-state-review-02 python3 /workspace/tmp/audit-public/audit/check_completed_results.py
 ```
 
-The actual wrapper JSON records preserve the ordered arguments and checked working directory. Preflight and prepare used no `--lake` override; target-run used the explicit trusted Lake path shown above. The runner/profile have this machine's trusted toolchain path and local temporary paths; relocation requires updating auditor path configuration while retaining pinned source, trusted specifications, and allowed foundations. The public source is reproduced from Git rather than from compiled submission artifacts.
+The actual wrapper JSON records preserve the ordered arguments and checked working directory. Preflight and prepare used no `--lake` override; target-run used the explicit trusted Lake path shown above. The runner and profile use the placeholder directories described in [EVIDENCE.md](../../EVIDENCE.md); configure them for a new environment before reuse while retaining the pinned source and allowed foundations. The public source is reproduced from Git rather than from compiled submission artifacts.
 
-The curated public bundle contains textual workflow/harness files, configs, provenance, hashes, actual argv/logs, and project-check outputs. The gigantic raw NDJSON exports are deliberately omitted from that public curated bundle; their exact hashes, sizes, and regeneration commands are retained. Compressed verified copies and a tracked-source archive are preserved in the local durable verification archive. No fresh check is represented solely by the earlier historical logs, and no original manuscript, current Lean production source, or remote repository was mutated by this verifier.
+The curated public bundle contains textual workflow/harness files, configs, provenance, hashes, actual argv/logs, and project-check outputs. The gigantic raw NDJSON exports are deliberately omitted from that public curated bundle; their exact hashes, sizes, and regeneration commands are retained.
 
 No unresolved mathematical obligation or outstanding configured check remains in this verified cofinal statement. Optional stronger results, award decisions, and independent human referee assessment are outside this verdict.

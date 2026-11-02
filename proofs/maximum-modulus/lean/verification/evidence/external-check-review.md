@@ -63,7 +63,5 @@ descendant RSS, and wall limits are recorded; no imposed address-space or new
 stack limit is claimed. No Lean kernel check was disabled.
 
 **Finding.** No mismatch in the final goal, permitted production axioms, export
-provenance, or recorded acceptance was found. An obsolete pending-finalization
-paragraph was reported to the root reviewer and was removed from the current
-`audit/report.md`; the earlier draft remains preserved separately. The final
+provenance, or recorded acceptance was found. The final
 result is local verification evidence, not official prize approval or payment.

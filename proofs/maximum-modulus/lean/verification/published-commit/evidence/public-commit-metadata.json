@@ -9,9 +9,9 @@
         "-p",
         "c063e5f83dfa71c97871eabc8b70cf8a8c1e0bc9"
       ],
-      "cwd": "/private/tmp/mm-lean-published-20261011/sources/site",
+      "cwd": "/workspace/tmp/audit-public/sources/site",
       "exit_code": 0,
-      "stdout": "tree f65b9f1a4865840f9aba4b17f2b2cad9c08dbd43\nparent b7ac532823d25f92d7740f2141cc053a8dc2a850\nauthor liyunpeng1991 <liyunpengcn1991@gmail.com> 1791664177 +0800\ncommitter liyunpeng1991 <liyunpengcn1991@gmail.com> 1791664177 +0800\n\nPublish maximum-modulus paper v2 and complete cofinal Lean proof",
+      "stdout": "tree f65b9f1a4865840f9aba4b17f2b2cad9c08dbd43\nparent b7ac532823d25f92d7740f2141cc053a8dc2a850\nauthor liyunpeng1991 <[email omitted]> 1791664177 +0800\ncommitter liyunpeng1991 <[email omitted]> 1791664177 +0800\n\nPublish maximum-modulus paper v2 and complete cofinal Lean proof",
       "stderr": ""
     },
     {
@@ -20,7 +20,7 @@
         "rev-parse",
         "refs/remotes/origin/main"
       ],
-      "cwd": "/private/tmp/mm-lean-published-20261011/sources/site",
+      "cwd": "/workspace/tmp/audit-public/sources/site",
       "exit_code": 0,
       "stdout": "c063e5f83dfa71c97871eabc8b70cf8a8c1e0bc9\n",
       "stderr": ""
@@ -33,7 +33,7 @@
         "c063e5f83dfa71c97871eabc8b70cf8a8c1e0bc9",
         "refs/remotes/origin/main"
       ],
-      "cwd": "/private/tmp/mm-lean-published-20261011/sources/site",
+      "cwd": "/workspace/tmp/audit-public/sources/site",
       "exit_code": 0,
       "stdout": "",
       "stderr": ""

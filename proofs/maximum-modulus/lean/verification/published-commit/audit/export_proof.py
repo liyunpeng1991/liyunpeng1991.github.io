@@ -5,7 +5,7 @@ import pathlib
 import subprocess
 import time
 
-run = pathlib.Path('/private/tmp/mm-lean-published-20261011')
+run = pathlib.Path('/workspace/tmp/audit-public')
 root = run / 'sources/site/proofs/maximum-modulus/lean'
 out = run / 'audit/exports'
 out.mkdir(exist_ok=True)

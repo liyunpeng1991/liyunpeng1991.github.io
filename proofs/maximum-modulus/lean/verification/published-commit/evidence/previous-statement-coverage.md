@@ -2,7 +2,7 @@
 
 The original target is Hayman–Lingham Problem 2.16(b), read with the explicit
 non-monomial restriction in Glücksam–Pardo-Simón Question 1.1(b) and
-Pardo-Simón–Sixsmith's introduction. These are the user-specified arXiv
+Pardo-Simón–Sixsmith's introduction. These are the cited arXiv
 versions, respectively `1809.07200v2`, `2208.11154v2`, and `2607.09462v1`.
 The question asks whether one non-monomial entire function can have its
 number of exact maximum-modulus points tend to infinity on all radii.

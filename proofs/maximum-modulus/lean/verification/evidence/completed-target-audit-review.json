@@ -26,19 +26,19 @@
       ],
       "commands": [
         {
-          "path": "/private/tmp/mm-lean-verify-20261010/audit/workflow-run-01/0000-0.log",
+          "path": "/workspace/tmp/audit-history/audit/workflow-run-01/0000-0.log",
           "recorded_sha256": "478f6c60461fec07c0690d88db30bf23b6c2c76eae38d6d39c74e42b062529a5",
           "actual_sha256": "478f6c60461fec07c0690d88db30bf23b6c2c76eae38d6d39c74e42b062529a5",
           "exit_code": 0
         },
         {
-          "path": "/private/tmp/mm-lean-verify-20261010/audit/workflow-run-01/0000-1.log",
+          "path": "/workspace/tmp/audit-history/audit/workflow-run-01/0000-1.log",
           "recorded_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "exit_code": 0
         },
         {
-          "path": "/private/tmp/mm-lean-verify-20261010/audit/workflow-run-01/0000-2.log",
+          "path": "/workspace/tmp/audit-history/audit/workflow-run-01/0000-2.log",
           "recorded_sha256": "6a84e6415f5f8b053c7dfba6f346893168273cf59c0b1b46e497fef345d91a3e",
           "actual_sha256": "6a84e6415f5f8b053c7dfba6f346893168273cf59c0b1b46e497fef345d91a3e",
           "exit_code": 0
@@ -61,19 +61,19 @@
       ],
       "commands": [
         {
-          "path": "/private/tmp/mm-lean-verify-20261010/audit/workflow-run-01/0001-0.log",
+          "path": "/workspace/tmp/audit-history/audit/workflow-run-01/0001-0.log",
           "recorded_sha256": "478f6c60461fec07c0690d88db30bf23b6c2c76eae38d6d39c74e42b062529a5",
           "actual_sha256": "478f6c60461fec07c0690d88db30bf23b6c2c76eae38d6d39c74e42b062529a5",
           "exit_code": 0
         },
         {
-          "path": "/private/tmp/mm-lean-verify-20261010/audit/workflow-run-01/0001-1.log",
+          "path": "/workspace/tmp/audit-history/audit/workflow-run-01/0001-1.log",
           "recorded_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "exit_code": 0
         },
         {
-          "path": "/private/tmp/mm-lean-verify-20261010/audit/workflow-run-01/0001-2.log",
+          "path": "/workspace/tmp/audit-history/audit/workflow-run-01/0001-2.log",
           "recorded_sha256": "427de9583c6dbf54d6e677d488d9f0cb361e5535b5ec409f86d3f96c3fd5f7bd",
           "actual_sha256": "427de9583c6dbf54d6e677d488d9f0cb361e5535b5ec409f86d3f96c3fd5f7bd",
           "exit_code": 0
@@ -96,19 +96,19 @@
       ],
       "commands": [
         {
-          "path": "/private/tmp/mm-lean-verify-20261010/audit/workflow-run-01/0002-0.log",
+          "path": "/workspace/tmp/audit-history/audit/workflow-run-01/0002-0.log",
           "recorded_sha256": "478f6c60461fec07c0690d88db30bf23b6c2c76eae38d6d39c74e42b062529a5",
           "actual_sha256": "478f6c60461fec07c0690d88db30bf23b6c2c76eae38d6d39c74e42b062529a5",
           "exit_code": 0
         },
         {
-          "path": "/private/tmp/mm-lean-verify-20261010/audit/workflow-run-01/0002-1.log",
+          "path": "/workspace/tmp/audit-history/audit/workflow-run-01/0002-1.log",
           "recorded_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "exit_code": 0
         },
         {
-          "path": "/private/tmp/mm-lean-verify-20261010/audit/workflow-run-01/0002-2.log",
+          "path": "/workspace/tmp/audit-history/audit/workflow-run-01/0002-2.log",
           "recorded_sha256": "cab2d3ee8741543926f2cd24d1c6a62163ac959817c914d7cbc35031dfebf48c",
           "actual_sha256": "cab2d3ee8741543926f2cd24d1c6a62163ac959817c914d7cbc35031dfebf48c",
           "exit_code": 0
@@ -131,19 +131,19 @@
       ],
       "commands": [
         {
-          "path": "/private/tmp/mm-lean-verify-20261010/audit/workflow-run-01/0003-0.log",
+          "path": "/workspace/tmp/audit-history/audit/workflow-run-01/0003-0.log",
           "recorded_sha256": "03bd0d7c9ccb211fd6da896d781d28a197b3348bee6752dc107e92e91a396da2",
           "actual_sha256": "03bd0d7c9ccb211fd6da896d781d28a197b3348bee6752dc107e92e91a396da2",
           "exit_code": 0
         },
         {
-          "path": "/private/tmp/mm-lean-verify-20261010/audit/workflow-run-01/0003-1.log",
+          "path": "/workspace/tmp/audit-history/audit/workflow-run-01/0003-1.log",
           "recorded_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "exit_code": 0
         },
         {
-          "path": "/private/tmp/mm-lean-verify-20261010/audit/workflow-run-01/0003-2.log",
+          "path": "/workspace/tmp/audit-history/audit/workflow-run-01/0003-2.log",
           "recorded_sha256": "ad9dc72afef31b529f97fd4a5a38dc209cccf1298514e4b9887d687812a77764",
           "actual_sha256": "ad9dc72afef31b529f97fd4a5a38dc209cccf1298514e4b9887d687812a77764",
           "exit_code": 0
@@ -166,19 +166,19 @@
       ],
       "commands": [
         {
-          "path": "/private/tmp/mm-lean-verify-20261010/audit/workflow-run-01/0004-0.log",
+          "path": "/workspace/tmp/audit-history/audit/workflow-run-01/0004-0.log",
           "recorded_sha256": "fd1fd07c8e1c43887b7aa47f25cdc50ead0d2eedc9424814a35fcc9d69773b44",
           "actual_sha256": "fd1fd07c8e1c43887b7aa47f25cdc50ead0d2eedc9424814a35fcc9d69773b44",
           "exit_code": 0
         },
         {
-          "path": "/private/tmp/mm-lean-verify-20261010/audit/workflow-run-01/0004-1.log",
+          "path": "/workspace/tmp/audit-history/audit/workflow-run-01/0004-1.log",
           "recorded_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "exit_code": 0
         },
         {
-          "path": "/private/tmp/mm-lean-verify-20261010/audit/workflow-run-01/0004-2.log",
+          "path": "/workspace/tmp/audit-history/audit/workflow-run-01/0004-2.log",
           "recorded_sha256": "fea5a6dca800baa633f8bd8067b3417dd5e61351daefd7ad2d0ac022dbebe18c",
           "actual_sha256": "fea5a6dca800baa633f8bd8067b3417dd5e61351daefd7ad2d0ac022dbebe18c",
           "exit_code": 0
@@ -201,19 +201,19 @@
       ],
       "commands": [
         {
-          "path": "/private/tmp/mm-lean-verify-20261010/audit/workflow-run-01/0005-0.log",
+          "path": "/workspace/tmp/audit-history/audit/workflow-run-01/0005-0.log",
           "recorded_sha256": "ef658f54d57ead7f2b935e230986377b53e9db9e2660e648b5df1539d28b1b09",
           "actual_sha256": "ef658f54d57ead7f2b935e230986377b53e9db9e2660e648b5df1539d28b1b09",
           "exit_code": 0
         },
         {
-          "path": "/private/tmp/mm-lean-verify-20261010/audit/workflow-run-01/0005-1.log",
+          "path": "/workspace/tmp/audit-history/audit/workflow-run-01/0005-1.log",
           "recorded_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "exit_code": 0
         },
         {
-          "path": "/private/tmp/mm-lean-verify-20261010/audit/workflow-run-01/0005-2.log",
+          "path": "/workspace/tmp/audit-history/audit/workflow-run-01/0005-2.log",
           "recorded_sha256": "6c6bc9d41af8bacf85782539a24e3c77ccde8f8e66419be22b12f4c63c6a595d",
           "actual_sha256": "6c6bc9d41af8bacf85782539a24e3c77ccde8f8e66419be22b12f4c63c6a595d",
           "exit_code": 0
@@ -236,19 +236,19 @@
       ],
       "commands": [
         {
-          "path": "/private/tmp/mm-lean-verify-20261010/audit/workflow-run-01/0006-0.log",
+          "path": "/workspace/tmp/audit-history/audit/workflow-run-01/0006-0.log",
           "recorded_sha256": "ef658f54d57ead7f2b935e230986377b53e9db9e2660e648b5df1539d28b1b09",
           "actual_sha256": "ef658f54d57ead7f2b935e230986377b53e9db9e2660e648b5df1539d28b1b09",
           "exit_code": 0
         },
         {
-          "path": "/private/tmp/mm-lean-verify-20261010/audit/workflow-run-01/0006-1.log",
+          "path": "/workspace/tmp/audit-history/audit/workflow-run-01/0006-1.log",
           "recorded_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "exit_code": 0
         },
         {
-          "path": "/private/tmp/mm-lean-verify-20261010/audit/workflow-run-01/0006-2.log",
+          "path": "/workspace/tmp/audit-history/audit/workflow-run-01/0006-2.log",
           "recorded_sha256": "641c4422044e1b4d1eeac0f5eb723327c7f0652b76f9511ff0e5bdde747eef4b",
           "actual_sha256": "641c4422044e1b4d1eeac0f5eb723327c7f0652b76f9511ff0e5bdde747eef4b",
           "exit_code": 0
@@ -271,19 +271,19 @@
       ],
       "commands": [
         {
-          "path": "/private/tmp/mm-lean-verify-20261010/audit/workflow-run-01/0007-0.log",
+          "path": "/workspace/tmp/audit-history/audit/workflow-run-01/0007-0.log",
           "recorded_sha256": "ef658f54d57ead7f2b935e230986377b53e9db9e2660e648b5df1539d28b1b09",
           "actual_sha256": "ef658f54d57ead7f2b935e230986377b53e9db9e2660e648b5df1539d28b1b09",
           "exit_code": 0
         },
         {
-          "path": "/private/tmp/mm-lean-verify-20261010/audit/workflow-run-01/0007-1.log",
+          "path": "/workspace/tmp/audit-history/audit/workflow-run-01/0007-1.log",
           "recorded_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "actual_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "exit_code": 0
         },
         {
-          "path": "/private/tmp/mm-lean-verify-20261010/audit/workflow-run-01/0007-2.log",
+          "path": "/workspace/tmp/audit-history/audit/workflow-run-01/0007-2.log",
           "recorded_sha256": "2c916e505e5143d2a18bb7e611d1805b7b5b4195ea33caf9f3fca9d5bdfde61b",
           "actual_sha256": "2c916e505e5143d2a18bb7e611d1805b7b5b4195ea33caf9f3fca9d5bdfde61b",
           "exit_code": 0
@@ -675,7 +675,7 @@
     }
   ],
   "manuscript": {
-    "path": "/Users/gluon/Documents/ChatGPT/Maximum Modulus/maximum_modulus_points.tex",
+    "path": "/workspace/users/researcher/project/maximum_modulus_points.tex",
     "expected_sha256": "bc951c3ffa7d3579b2f39a0949e38db27338ac32ac050e3f5359d4452573a7b1",
     "actual_sha256": "bc951c3ffa7d3579b2f39a0949e38db27338ac32ac050e3f5359d4452573a7b1",
     "unchanged": true
@@ -697,7 +697,7 @@
       "propext"
     ],
     "scope": "Each project module sequentially, relative to pinned imports; no fresh replay of all mathlib or independent external checker claimed.",
-    "copied_logs_directory": "/private/tmp/mm-lean-verify-20261010/evidence/original-clean-verification/logs"
+    "copied_logs_directory": "/workspace/tmp/audit-history/evidence/original-clean-verification/logs"
   },
   "exports_commands": [
     {
@@ -706,7 +706,7 @@
         "build",
         "+MaximumModulus.Audit.ComparatorChallenge"
       ],
-      "cwd": "/private/tmp/mm-lean-verify-20261010/sources/proof",
+      "cwd": "/workspace/tmp/audit-history/sources/proof",
       "exit_code": 0,
       "elapsed_seconds": 6.579120500013232
     },
@@ -752,7 +752,7 @@
         "semiOutParam",
         "outParam"
       ],
-      "cwd": "/private/tmp/mm-lean-verify-20261010/sources/proof",
+      "cwd": "/workspace/tmp/audit-history/sources/proof",
       "exit_code": 0,
       "elapsed_seconds": 8.670322458259761,
       "bytes": 54014504,
@@ -765,7 +765,7 @@
         "build",
         "+MaximumModulus.AllRadii"
       ],
-      "cwd": "/private/tmp/mm-lean-verify-20261010/sources/proof",
+      "cwd": "/workspace/tmp/audit-history/sources/proof",
       "exit_code": 0,
       "elapsed_seconds": 4.134245290886611
     },
@@ -811,7 +811,7 @@
         "semiOutParam",
         "outParam"
       ],
-      "cwd": "/private/tmp/mm-lean-verify-20261010/sources/proof",
+      "cwd": "/workspace/tmp/audit-history/sources/proof",
       "exit_code": 0,
       "elapsed_seconds": 21.71034858422354,
       "bytes": 360280894,

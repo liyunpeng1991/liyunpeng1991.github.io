@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Read-only public Git retrieval; execute no project program."""
 import datetime, json, os, pathlib, re, subprocess, sys, time
-run = pathlib.Path('/private/tmp/mm-lean-published-20261011')
+run = pathlib.Path('/workspace/tmp/audit-public')
 repo = 'https://github.com/liyunpeng1991/liyunpeng1991.github.io.git'
 sha = sys.argv[1]
 assert re.fullmatch('[0-9a-f]{40}', sha), 'Expected full commit SHA'

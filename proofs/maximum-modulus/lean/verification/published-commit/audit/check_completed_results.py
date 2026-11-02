@@ -1,5 +1,5 @@
 import datetime, hashlib, json, pathlib, re, subprocess
-run=pathlib.Path('/private/tmp/mm-lean-published-20261011')
+run=pathlib.Path('/workspace/tmp/audit-public')
 root=run/'sources/site/proofs/maximum-modulus/lean'
 repo=run/'sources/site'
 sha=json.loads((run/'evidence/public-input.json').read_text())['selected_commit']

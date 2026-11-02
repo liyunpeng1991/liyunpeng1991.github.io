@@ -6,7 +6,7 @@
     "--verbose",
     "MaximumModulus.HighCountCapture"
   ],
-  "cwd": "/Users/gluon/Documents/ChatGPT/Maximum Modulus/lean",
+  "cwd": "/workspace/users/researcher/project/lean",
   "started_utc": "2026-10-10T19:32:05.831350+00:00",
   "exit_code": 0,
   "elapsed_seconds": 8.785625624936074

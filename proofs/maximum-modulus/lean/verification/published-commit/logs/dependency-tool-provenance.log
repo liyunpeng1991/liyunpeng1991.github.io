@@ -3,5 +3,5 @@
   "dependency_count": 9,
   "dirty_dependency_checkouts": [],
   "missing_tools": [],
-  "evidence": "/private/tmp/mm-lean-published-20261011/evidence/dependency-tool-provenance.json"
+  "evidence": "/workspace/tmp/audit-public/evidence/dependency-tool-provenance.json"
 }

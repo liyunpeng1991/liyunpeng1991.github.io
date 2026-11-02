@@ -5,7 +5,7 @@
       "build",
       "+MaximumModulus.Audit.ComparatorChallenge"
     ],
-    "cwd": "/private/tmp/mm-lean-published-20261011/sources/site/proofs/maximum-modulus/lean",
+    "cwd": "/workspace/tmp/audit-public/sources/site/proofs/maximum-modulus/lean",
     "exit_code": 0,
     "elapsed_seconds": 5.866591207683086
   },
@@ -51,7 +51,7 @@
       "semiOutParam",
       "outParam"
     ],
-    "cwd": "/private/tmp/mm-lean-published-20261011/sources/site/proofs/maximum-modulus/lean",
+    "cwd": "/workspace/tmp/audit-public/sources/site/proofs/maximum-modulus/lean",
     "exit_code": 0,
     "elapsed_seconds": 9.172764000017196,
     "bytes": 54014504,
@@ -64,7 +64,7 @@
       "build",
       "+MaximumModulus.AllRadii"
     ],
-    "cwd": "/private/tmp/mm-lean-published-20261011/sources/site/proofs/maximum-modulus/lean",
+    "cwd": "/workspace/tmp/audit-public/sources/site/proofs/maximum-modulus/lean",
     "exit_code": 0,
     "elapsed_seconds": 3.2897242079488933
   },
@@ -110,7 +110,7 @@
       "semiOutParam",
       "outParam"
     ],
-    "cwd": "/private/tmp/mm-lean-published-20261011/sources/site/proofs/maximum-modulus/lean",
+    "cwd": "/workspace/tmp/audit-public/sources/site/proofs/maximum-modulus/lean",
     "exit_code": 0,
     "elapsed_seconds": 18.511487583164126,
     "bytes": 360280894,

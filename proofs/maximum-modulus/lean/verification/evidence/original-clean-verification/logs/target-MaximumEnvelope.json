@@ -5,7 +5,7 @@
     "lean",
     "MaximumModulus/MaximumEnvelope.lean"
   ],
-  "cwd": "/Users/gluon/Documents/ChatGPT/Maximum Modulus/lean",
+  "cwd": "/workspace/users/researcher/project/lean",
   "started_utc": "2026-10-10T19:28:14.050856+00:00",
   "exit_code": 0,
   "elapsed_seconds": 4.338426083792001

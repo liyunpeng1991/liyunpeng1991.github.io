@@ -6,7 +6,7 @@
     "--verbose",
     "MaximumModulus.GlobalCharts"
   ],
-  "cwd": "/private/tmp/mm-lean-published-20261011/sources/site/proofs/maximum-modulus/lean",
+  "cwd": "/workspace/tmp/audit-public/sources/site/proofs/maximum-modulus/lean",
   "started_utc": "2026-10-10T20:38:49.676191+00:00",
   "exit_code": 0,
   "elapsed_seconds": 8.220108457840979

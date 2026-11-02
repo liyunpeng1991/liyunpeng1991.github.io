@@ -1,5 +1,7 @@
 **Overall verdict: Verification passed.**
 
+Published evidence copy: local paths are substituted; see [evidence conventions](../../EVIDENCE.md).
+
 The local formalization fully solves the specified original all-radii question with the required literal function-value statement. Its frozen temporary audit snapshot `8b731b51dcb0ed3d7e8c6463b6266c35d8099c85` passed the sandboxed clean project build and all 8 manifest targets, including all four independently written statement/growth/finiteness bridges. Every target's actual transitive axiom output is exactly `propext`, `Classical.choice`, and `Quot.sound`; no placeholder or custom proof axiom appears. The original project's clean verification also passed 43 direct source checks, 42 sequential project-module kernel replays, and the integrity scan. The independently specified final theorem then passed configured comparison and acceptance by Lean paranoid, lean4lean, nanoda, con-leche, con-ron, and Lean default. Post-check hashes confirm source/configuration/dependency/export stability and an unchanged manuscript. No additional mathematical premise or extended proof axiom is required. This verdict concerns proof verification, not an award or publication decision.
 
 | Required question | Final judgment | Evidence |
@@ -13,13 +15,13 @@ The observed verification levels are static statement/dependency inspection, act
 
 ## Pinned scope and evidence
 
-This is direct local-source verification. There is no awards pull request, proof repository publication, submitter-specified Git revision, or proposed GitHub action. Awards base/head branches, award identifiers, JSP identifiers, and Erdős numbering are not applicable to this run. The temporary commit is only a reproducible audit snapshot; it is not an author-submitted or published revision.
+This historical audit checked temporary source snapshot `8b731b51dcb0ed3d7e8c6463b6266c35d8099c85` before publication.
 
-- Original project: `/Users/gluon/Documents/ChatGPT/Maximum Modulus/lean`.
-- Manuscript: `/Users/gluon/Documents/ChatGPT/Maximum Modulus/maximum_modulus_points.tex`, read as a candidate proof and left unchanged. Both the executed project integrity audit and a separate read-only recheck at `2026-10-10T19:38:22.522911+00:00` record SHA256 `bc951c3ffa7d3579b2f39a0949e38db27338ac32ac050e3f5359d4452573a7b1`; [completed-target-audit-review.json](evidence/completed-target-audit-review.json).
-- Frozen proof root: `/private/tmp/mm-lean-verify-20261010/sources/proof`.
+- Original project: `/workspace/users/researcher/project/lean`.
+- Manuscript: `/workspace/users/researcher/project/maximum_modulus_points.tex`, read as a candidate proof and left unchanged. Both the executed project integrity audit and a separate read-only recheck at `2026-10-10T19:38:22.522911+00:00` record SHA256 `bc951c3ffa7d3579b2f39a0949e38db27338ac32ac050e3f5359d4452573a7b1`; [completed-target-audit-review.json](evidence/completed-target-audit-review.json).
+- Frozen proof root: `/workspace/tmp/audit-history/sources/proof`.
 - Exact frozen Git revision: `8b731b51dcb0ed3d7e8c6463b6266c35d8099c85`, created `2026-10-10T19:25:24.768386+00:00`; role and hashes for 54 snapshot files are in [source-snapshot.json](evidence/source-snapshot.json). Of those, 53 production source/config/script files were copied exactly; the verifier intentionally supplied a snapshot-specific `.gitignore` before the temporary commit. The original `.gitignore` was never changed. Its [preserved diff](evidence/snapshot-gitignore.diff) changes cache/output packaging only; no proof, Lake configuration, dependency lock, or script changed. All 53 original and frozen production hashes were independently rechecked against the snapshot record.
-- Workflow: [the user-specified lean-verify skill](https://github.com/TheJustinSunPrize/awards/blob/16877004910734cecca83cc5af0fec2f5a4125b3/skills/lean-verify/SKILL.md), fixed at `16877004910734cecca83cc5af0fec2f5a4125b3`. Downloaded copies and hashes are under `/private/tmp/mm-lean-verify-workflow-20261010/`; downloads used system curl with TLS validation. Workflow script SHA256: `5db45dddcb4d588bc27e7c7161fbca5cedaa3e73e1c40843d21f5a214323cd07`.
+- Workflow: [the pinned lean-verify workflow](https://github.com/TheJustinSunPrize/awards/blob/16877004910734cecca83cc5af0fec2f5a4125b3/skills/lean-verify/SKILL.md), fixed at `16877004910734cecca83cc5af0fec2f5a4125b3`. Downloaded copies and hashes are under `/workspace/tmp/workflow/`; downloads used system curl with TLS validation. Workflow script SHA256: `5db45dddcb4d588bc27e7c7161fbca5cedaa3e73e1c40843d21f5a214323cd07`.
 - Manifest: [targets.json](audit/targets.json), SHA256 `ff4f6eac020fcbe484fee97c64fda93eb14822f8a1ead5fc6f9b9b9c81e22eb5`, with 8 targets and 7 original-statement requirements. Its `coverage: full` entries express semantic correspondence, not unexecuted mechanical results.
 - Independent bridge source: [OriginalProblem.lean](audit/OriginalProblem.lean), SHA256 `4be4fb7093e9dd1176de51aed1b3a755507c14ea7ac60e236c7e122e3fc992e7`.
 - Independent comparator specification: [ComparatorChallenge.lean](audit/ComparatorChallenge.lean), SHA256 `b51e5b557b2c057251c00629b327ca5417ecf91bc6319464c3097eece0c634bf`; [comparator.json](audit/comparator.json), SHA256 `264ba026cc3b363eb8141dac7715dc66d47ede31c4d14eeae20e07ff05e11b3d`.
@@ -30,7 +32,7 @@ The bridge and comparator sources are trusted auditor files installed as explici
 
 The specified original sources are [Hayman–Lingham, arXiv 1809.07200v2, Problem 2.16(b), printed page 29](https://arxiv.org/pdf/1809.07200v2#page=30), [Glücksam–Pardo-Simón, arXiv 2208.11154v2, Question 1.1(b)](https://arxiv.org/html/2208.11154v2#S1), and [Pardo-Simón–Sixsmith, arXiv 2607.09462v1, introduction](https://arxiv.org/html/2607.09462v1#S1). The problem asks whether one non-monomial entire function can have its number of exact maximum-modulus points tend to infinity on all radii. The later sources explicitly exclude monomials; this includes nonzero constants. The selected-radii limsup question, answered affirmatively by Herzog–Piranian in 1968, is a different proposition and remains compatible with the formal conclusion. The project's original-source review is `docs/sources.md`.
 
-The exact final target is `MaximumModulus.bounded_maxPoints_at_arbitrarily_large_radii`, at [AllRadii.lean:26](</Users/gluon/Documents/ChatGPT/Maximum Modulus/lean/MaximumModulus/AllRadii.lean:26>). Its hypotheses and conclusion are:
+The exact final target is `MaximumModulus.bounded_maxPoints_at_arbitrarily_large_radii`, at [AllRadii.lean:26](../MaximumModulus/AllRadii.lean#L26). Its hypotheses and conclusion are:
 
 ```lean
 (f : ℂ → ℂ)
@@ -45,7 +47,7 @@ Complex differentiability on the entire domain expresses entire holomorphy. Func
 
 The independently written `IndependentOriginal.CircleMaximizers` repeats the actual norm comparisons instead of aliasing production definitions. `IndependentOriginal.IntendedStatement` repeats the complete original hypotheses and quantifiers. Its `original_problem_solved` bridge applies the literal production theorem. Its independently defined growth predicate regards an infinite maximum set as a large-cardinality case; `original_all_radii_growth_impossible` contradicts that predicate using the supplied finite bounded radius. `original_count_not_tendsto_atTop` independently negates natural-count divergence, and `original_positive_circle_finiteness` connects the actual independently defined set to the production finiteness theorem. All four bridge targets were built, their source directly rechecked, and their declarations/axioms inspected with exit 0 in the sandboxed [workflow run](audit/workflow-run-01/result.json).
 
-For the implication, suppose all radii beyond some threshold have count greater than the fixed `B` (or have an infinite maximum set). The cofinal theorem supplies a larger radius with a finite maximum set of cardinality at most `B`, a contradiction; the production implication is at [AllRadii.lean:36](</Users/gluon/Documents/ChatGPT/Maximum Modulus/lean/MaximumModulus/AllRadii.lean:36>). Every positive circle is also proved finite for the original function class at [Finiteness.lean:187](</Users/gluon/Documents/ChatGPT/Maximum Modulus/lean/MaximumModulus/Finiteness.lean:187>), so the natural count has its intended meaning on the full positive domain.
+For the implication, suppose all radii beyond some threshold have count greater than the fixed `B` (or have an infinite maximum set). The cofinal theorem supplies a larger radius with a finite maximum set of cardinality at most `B`, a contradiction; the production implication is at [AllRadii.lean:36](../MaximumModulus/AllRadii.lean#L36). Every positive circle is also proved finite for the original function class at [Finiteness.lean:187](../MaximumModulus/Finiteness.lean#L187), so the natural count has its intended meaning on the full positive domain.
 
 The seven-row coverage matrix is in [statement-coverage.md](evidence/statement-coverage.md). The result resolves only the requested all-radii question; it does not claim a bound on every radius or refute selected-radii unboundedness.
 
@@ -58,7 +60,7 @@ The seven-row coverage matrix is in [statement-coverage.md](evidence/statement-c
 | Resource controls | Per-process CPU 1200 seconds and per-file size 2 GiB; descendant RSS monitored each second with a 10 GiB limit; total wall cap 1800 seconds. Stack inherited at 8,372,224 bytes. macOS rejected explicit address-space/stack setters; no address-space cap or newly imposed stack limit is claimed. Diagnostics are retained under `logs/isolation-limit-diagnostic.txt`. |
 | Lean pin | `leanprover/lean4:v4.35.0-rc4`; actual Lean reports `4.35.0-rc4`, `arm64-apple-darwin24.6.0`, commit `c29b6dda4f7c20e3eeaa717c4e565663c5cfa364`, Release. |
 | Lake | Actual Lake reports `5.0.0-src+c29b6dd (Lean version 4.35.0-rc4)`. Version commands exited 0; copies of original command records and outputs are under [evidence/setup-logs](evidence/setup-logs). |
-| Tool location and hashes | Exact local toolchain at `/Users/gluon/Documents/ChatGPT/Maximum Modulus/lean/.tools/lean-4.35.0-rc4-darwin_aarch64/bin`. Frozen local hashes for Lean, Lake, replay tools, and all bundled external checkers are in [dependency-tool-provenance.json](evidence/dependency-tool-provenance.json); `leanexport` is separately recorded in [export-tool-provenance.json](evidence/export-tool-provenance.json), SHA256 `92104293b343d52046207d46427d6fa42043166dd79282d7c1e2825e61857427`. These are local executable hashes, not publisher signatures. Elan is not in the sanitized verification PATH and is not used for these checks. |
+| Tool location and hashes | Exact local toolchain at `/workspace/users/researcher/project/lean/.tools/lean-4.35.0-rc4-darwin_aarch64/bin`. Frozen local hashes for Lean, Lake, replay tools, and all bundled external checkers are in [dependency-tool-provenance.json](evidence/dependency-tool-provenance.json); `leanexport` is separately recorded in [export-tool-provenance.json](evidence/export-tool-provenance.json), SHA256 `92104293b343d52046207d46427d6fa42043166dd79282d7c1e2825e61857427`. These are local executable hashes, not publisher signatures. Elan is not in the sanitized verification PATH and is not used for these checks. |
 | Dependency lock | `lake-manifest.json` SHA256 `cb333575666396aefa2ed281978edc586f0535a0079b76012f32db0f18052b38`. All 9 actual copied dependency checkouts match the lock, and all have clean Git status. Actual Git commands and outputs are in [dependency-tool-provenance.json](evidence/dependency-tool-provenance.json). |
 | Cache provenance | Imported dependency build products were copied from the pinned original project's mathlib cache, fetched with mathlib's `lake exe cache get`; actual fetch commands and exit-0 records are copied under [evidence/setup-logs](evidence/setup-logs). The frozen project's own build products were removed before its clean build. The project clean build does not itself recompile all mathlib sources. Full target-closure comparison/replay results are reported separately below. |
 | Sandboxed clean build | `lake build` from the frozen proof root exited 0 in 36.170943 seconds; peak monitored descendant RSS 8,734,654,464 bytes. Actual argv, environment, timing, and limits: [isolated-clean-build.json](logs/isolated-clean-build.json); output: [isolated-clean-build.log](logs/isolated-clean-build.log). |
@@ -112,39 +114,39 @@ The exported challenge has 54,014,504 bytes and SHA256 `ac2fe5af1de529ac36074061
 
 ## Reproduction commands actually executed
 
-The sandbox commands below launch the same trusted runner. Outer invocations used `/Users/gluon/Documents/ChatGPT/Maximum Modulus/lean` or `/private/tmp/mm-lean-verify-20261010/sources/proof`; the runner's checked inner working directory was always `/private/tmp/mm-lean-verify-20261010/sources/proof`. Command logs retain the complete environment and resource controls.
+The sandbox commands below launch the same trusted runner. Outer invocations used `/workspace/users/researcher/project/lean` or `/workspace/tmp/audit-history/sources/proof`; the runner's checked inner working directory was always `/workspace/tmp/audit-history/sources/proof`. Command logs retain the complete environment and resource controls.
 
 The root verifier executed the clean frozen-source build before the target workflow:
 
 ```text
-python3 /private/tmp/mm-lean-verify-20261010/audit/run_isolated.py isolated-clean-build lake build
+python3 /workspace/tmp/audit-history/audit/run_isolated.py isolated-clean-build lake build
 ```
 
 The following preflight, prepare, and read-only provenance commands were actually executed and each exited 0:
 
 ```text
-python3 /private/tmp/mm-lean-verify-20261010/audit/run_isolated.py workflow-preflight-01 python3 /private/tmp/mm-lean-verify-workflow-20261010/scripts/audit.py preflight /private/tmp/mm-lean-verify-20261010/audit/targets.json --out /private/tmp/mm-lean-verify-20261010/audit/workflow-preflight
+python3 /workspace/tmp/audit-history/audit/run_isolated.py workflow-preflight-01 python3 /workspace/tmp/workflow/scripts/audit.py preflight /workspace/tmp/audit-history/audit/targets.json --out /workspace/tmp/audit-history/audit/workflow-preflight
 
-python3 /private/tmp/mm-lean-verify-20261010/audit/run_isolated.py workflow-prepare-01 python3 /private/tmp/mm-lean-verify-workflow-20261010/scripts/audit.py prepare /private/tmp/mm-lean-verify-20261010/audit/targets.json --out /private/tmp/mm-lean-verify-20261010/audit/workflow-prepare
+python3 /workspace/tmp/audit-history/audit/run_isolated.py workflow-prepare-01 python3 /workspace/tmp/workflow/scripts/audit.py prepare /workspace/tmp/audit-history/audit/targets.json --out /workspace/tmp/audit-history/audit/workflow-prepare
 
-python3 /private/tmp/mm-lean-verify-20261010/audit/run_isolated.py dependency-tool-provenance-01 python3 /private/tmp/mm-lean-verify-20261010/audit/collect_provenance.py
+python3 /workspace/tmp/audit-history/audit/run_isolated.py dependency-tool-provenance-01 python3 /workspace/tmp/audit-history/audit/collect_provenance.py
 ```
 
 The root verifier then executed the actual target workflow and comparator inside the native sandbox, both with exit 0:
 
 ```text
-python3 /private/tmp/mm-lean-verify-20261010/audit/run_isolated.py workflow-target-run-01 python3 /private/tmp/mm-lean-verify-workflow-20261010/scripts/audit.py run /private/tmp/mm-lean-verify-20261010/audit/targets.json --out /private/tmp/mm-lean-verify-20261010/audit/workflow-run-01 --lake /Users/gluon/Documents/ChatGPT/Maximum Modulus/lean/.tools/lean-4.35.0-rc4-darwin_aarch64/bin/lake --timeout 300
+python3 /workspace/tmp/audit-history/audit/run_isolated.py workflow-target-run-01 python3 /workspace/tmp/workflow/scripts/audit.py run /workspace/tmp/audit-history/audit/targets.json --out /workspace/tmp/audit-history/audit/workflow-run-01 --lake /workspace/users/researcher/project/lean/.tools/lean-4.35.0-rc4-darwin_aarch64/bin/lake --timeout 300
 
-python3 /private/tmp/mm-lean-verify-20261010/audit/run_isolated.py comparator-exports-01 python3 /private/tmp/mm-lean-verify-20261010/audit/export_proof.py
+python3 /workspace/tmp/audit-history/audit/run_isolated.py comparator-exports-01 python3 /workspace/tmp/audit-history/audit/export_proof.py
 
-python3 /private/tmp/mm-lean-verify-20261010/audit/run_isolated.py comparator-paranoid-01 lake comparator --config /private/tmp/mm-lean-verify-20261010/audit/comparator.json --challenge-from-export /private/tmp/mm-lean-verify-20261010/audit/exports/challenge.ndjson --solution-from-export /private/tmp/mm-lean-verify-20261010/audit/exports/solution.ndjson --paranoid --inadvisably-no-sandbox
+python3 /workspace/tmp/audit-history/audit/run_isolated.py comparator-paranoid-01 lake comparator --config /workspace/tmp/audit-history/audit/comparator.json --challenge-from-export /workspace/tmp/audit-history/audit/exports/challenge.ndjson --solution-from-export /workspace/tmp/audit-history/audit/exports/solution.ndjson --paranoid --inadvisably-no-sandbox
 ```
 
-The original clean verification's source/build/replay commands ran from `/Users/gluon/Documents/ChatGPT/Maximum Modulus/lean`; each command, working directory, UTC start, exit status, elapsed time, and output is copied under `evidence/original-clean-verification/logs/`. The verifier removed `.lake/build`, executed `lake build`, directly checked each of 42 project module sources plus `MaximumModulus.lean`, checked `CheckAxioms.lean`, then ran `lake env leanchecker --verbose MaximumModulus.<Module>` sequentially for every project module. Full individual command arguments must be read from the retained JSON records rather than inferred as a fresh replay of dependency modules.
+The original clean verification's source/build/replay commands ran from `/workspace/users/researcher/project/lean`; each command, working directory, UTC start, exit status, elapsed time, and output is copied under `evidence/original-clean-verification/logs/`. The verifier removed `.lake/build`, executed `lake build`, directly checked each of 42 project module sources plus `MaximumModulus.lean`, checked `CheckAxioms.lean`, then ran `lake env leanchecker --verbose MaximumModulus.<Module>` sequentially for every project module. Full individual command arguments must be read from the retained JSON records rather than inferred as a fresh replay of dependency modules.
 
 The frozen target workflow ran `lake build +<module>`, `lake env lean <actual-source>`, and `lake env lean <generated-audit>` for each target. Exact commands, logs, hashes, statuses, and timings for all targets are in [workflow-run-01/result.json](audit/workflow-run-01/result.json). Static manifest requirements are kept distinct from the script's `semantic_verdict: not_determined`; the semantic verdict in this report comes from the independent correspondence and bridge checks plus reviewed unconditional proof chain.
 
-The read-only post-comparison source/config/dependency/export review is recorded at `2026-10-10T19:40:48.942449+00:00` in [post-comparator-stability.json](evidence/post-comparator-stability.json). No proof source, lockfile, installed toolchain, or dependency checkout was modified by that review. The former interim report is retained as [report-draft.md](audit/report-draft.md).
+The read-only post-comparison source/config/dependency/export review is recorded at `2026-10-10T19:40:48.942449+00:00` in [post-comparator-stability.json](evidence/post-comparator-stability.json). No proof source, lockfile, installed toolchain, or dependency checkout was modified by that review.
 
 ## Findings, limits, and reproducible artifacts
 
@@ -154,8 +156,7 @@ The one source-packaging difference is the intentionally snapshot-specific `.git
 
 All configured checks completed. The final proof uses only the three standard foundations reported above, with no extra custom mathematical axiom or computational bypass. This local result does not infer award approval, payment, merge permission, publication status, or an identification between bibliographic, JSP, and Erdős numbering systems.
 
-The reproducible evidence includes the frozen source snapshot and lockfile; independently written challenge and bridges; exact manifest/config and their hashes; pinned workflow downloads; complete command/output logs; all target axiom reports; actual tool/dependency hashes; native isolation profile and probes; both exported proof artifacts and their verified hashes; the original clean verification logs; and post-run stability records. This run remains local and does not publish, submit, merge, or upload any artifact.
+The reproducible evidence includes the frozen source snapshot and lockfile; independently written challenge and bridges; exact manifest/config and their hashes; pinned workflow downloads; complete command/output logs; all target axiom reports; actual tool/dependency hashes; native isolation profile and probes; both exported proof artifacts and their verified hashes; the original clean verification logs; and post-run stability records.
 
 A separate read-only [external-check evidence review](evidence/external-check-review.md) rechecked the literal challenge, export hashes, absence of the private goal axiom from the solution export, all eight target axiom reports, checker acceptance, and native isolation scope. It found no remaining discrepancy and did not edit proof sources or rerun checkers.
 
-The durable local deliverables are preserved under `/Users/gluon/Documents/ChatGPT/Maximum Modulus/lean/verification/`: this report, complete auditor evidence and logs, raw exports, the pinned workflow, a verified `proof-snapshot.bundle`, and `archive-index.json` with hashes. The original temporary audit directory remains separate.

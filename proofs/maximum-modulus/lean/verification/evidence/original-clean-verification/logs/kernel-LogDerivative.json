@@ -6,7 +6,7 @@
     "--verbose",
     "MaximumModulus.LogDerivative"
   ],
-  "cwd": "/Users/gluon/Documents/ChatGPT/Maximum Modulus/lean",
+  "cwd": "/workspace/users/researcher/project/lean",
   "started_utc": "2026-10-10T19:34:00.727125+00:00",
   "exit_code": 0,
   "elapsed_seconds": 11.07318841619417

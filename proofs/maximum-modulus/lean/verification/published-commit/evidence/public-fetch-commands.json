@@ -13,9 +13,9 @@
       "--filter=blob:none",
       "--",
       "https://github.com/liyunpeng1991/liyunpeng1991.github.io.git",
-      "/private/tmp/mm-lean-published-20261011/sources/site"
+      "/workspace/tmp/audit-public/sources/site"
     ],
-    "cwd": "/private/tmp/mm-lean-published-20261011",
+    "cwd": "/workspace/tmp/audit-public",
     "environment": {
       "PATH": "/usr/bin:/bin:/usr/sbin:/sbin",
       "GIT_CONFIG_NOSYSTEM": "1",
@@ -36,12 +36,12 @@
       "-c",
       "core.hooksPath=/dev/null",
       "-C",
-      "/private/tmp/mm-lean-published-20261011/sources/site",
+      "/workspace/tmp/audit-public/sources/site",
       "cat-file",
       "-t",
       "c063e5f83dfa71c97871eabc8b70cf8a8c1e0bc9"
     ],
-    "cwd": "/private/tmp/mm-lean-published-20261011",
+    "cwd": "/workspace/tmp/audit-public",
     "environment": {
       "PATH": "/usr/bin:/bin:/usr/sbin:/sbin",
       "GIT_CONFIG_NOSYSTEM": "1",
@@ -62,12 +62,12 @@
       "-c",
       "core.hooksPath=/dev/null",
       "-C",
-      "/private/tmp/mm-lean-published-20261011/sources/site",
+      "/workspace/tmp/audit-public/sources/site",
       "cat-file",
       "-t",
       "c063e5f83dfa71c97871eabc8b70cf8a8c1e0bc9"
     ],
-    "cwd": "/private/tmp/mm-lean-published-20261011",
+    "cwd": "/workspace/tmp/audit-public",
     "environment": {
       "PATH": "/usr/bin:/bin:/usr/sbin:/sbin",
       "GIT_CONFIG_NOSYSTEM": "1",
@@ -88,12 +88,12 @@
       "-c",
       "core.hooksPath=/dev/null",
       "-C",
-      "/private/tmp/mm-lean-published-20261011/sources/site",
+      "/workspace/tmp/audit-public/sources/site",
       "checkout",
       "--detach",
       "c063e5f83dfa71c97871eabc8b70cf8a8c1e0bc9"
     ],
-    "cwd": "/private/tmp/mm-lean-published-20261011",
+    "cwd": "/workspace/tmp/audit-public",
     "environment": {
       "PATH": "/usr/bin:/bin:/usr/sbin:/sbin",
       "GIT_CONFIG_NOSYSTEM": "1",
@@ -114,11 +114,11 @@
       "-c",
       "core.hooksPath=/dev/null",
       "-C",
-      "/private/tmp/mm-lean-published-20261011/sources/site",
+      "/workspace/tmp/audit-public/sources/site",
       "rev-parse",
       "HEAD"
     ],
-    "cwd": "/private/tmp/mm-lean-published-20261011",
+    "cwd": "/workspace/tmp/audit-public",
     "environment": {
       "PATH": "/usr/bin:/bin:/usr/sbin:/sbin",
       "GIT_CONFIG_NOSYSTEM": "1",
@@ -139,12 +139,12 @@
       "-c",
       "core.hooksPath=/dev/null",
       "-C",
-      "/private/tmp/mm-lean-published-20261011/sources/site",
+      "/workspace/tmp/audit-public/sources/site",
       "status",
       "--porcelain=v1",
       "--untracked-files=all"
     ],
-    "cwd": "/private/tmp/mm-lean-published-20261011",
+    "cwd": "/workspace/tmp/audit-public",
     "environment": {
       "PATH": "/usr/bin:/bin:/usr/sbin:/sbin",
       "GIT_CONFIG_NOSYSTEM": "1",

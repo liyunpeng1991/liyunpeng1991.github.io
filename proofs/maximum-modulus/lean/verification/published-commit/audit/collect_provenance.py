@@ -9,9 +9,9 @@ import platform
 import shutil
 import subprocess
 
-run = pathlib.Path('/private/tmp/mm-lean-published-20261011')
+run = pathlib.Path('/workspace/tmp/audit-public')
 root = run / 'sources/site/proofs/maximum-modulus/lean'
-tool = pathlib.Path('/Users/gluon/Documents/ChatGPT/Maximum Modulus/lean/.tools/lean-4.35.0-rc4-darwin_aarch64')
+tool = pathlib.Path('/workspace/users/researcher/project/lean/.tools/lean-4.35.0-rc4-darwin_aarch64')
 
 def command(argv, cwd=None):
     p = subprocess.run(argv, cwd=cwd, text=True, capture_output=True, check=False)

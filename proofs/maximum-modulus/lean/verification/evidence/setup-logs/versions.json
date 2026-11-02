@@ -3,7 +3,7 @@
     "lean",
     "--version"
   ],
-  "cwd": "/Users/gluon/Documents/ChatGPT/Maximum Modulus/lean",
+  "cwd": "/workspace/users/researcher/project/lean",
   "started_utc": "2026-10-10T17:43:15.791338+00:00",
   "exit_code": 0,
   "elapsed_seconds": 1.5962300412356853

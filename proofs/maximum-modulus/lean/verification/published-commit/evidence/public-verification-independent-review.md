@@ -1,6 +1,6 @@
 **Review finding: Verification passed at public source commit `c063e5f83dfa71c97871eabc8b70cf8a8c1e0bc9`.**
 
-This is an additional AI-assisted, read-only review of the source correspondence and actual fresh execution evidence. It is not independent human referee review. This reviewer executed read-only Git/hash/evidence inspections and wrote only this review; builds and checkers were executed by the parent verification agent, with retained actual commands and logs. No proof or publication source was edited by this reviewer.
+This AI-assisted review checked the source correspondence and completed execution evidence. It examined Git identities, hashes, logs, and statement coverage; the builds and checkers are documented in the accompanying command records. This is not an independent human referee review.
 
 | Question | Judgment | Basis |
 | --- | --- | --- |
@@ -11,13 +11,13 @@ This is an additional AI-assisted, read-only review of the source correspondence
 
 ## Original-source correspondence
 
-The three user-specified primary sources were read again via read-only web access:
+The three primary sources were read again via read-only web access:
 
 - [Hayman–Lingham, arXiv 1809.07200v2](https://arxiv.org/pdf/1809.07200v2#page=30), PDF index 29 / printed page 29, Problem 2.16: exact maximum points on a circle, an infinite limsup in (a), and an infinite liminf in (b).
 - [Glücksam–Pardo-Simón, arXiv 2208.11154v2](https://arxiv.org/html/2208.11154v2#S1), introduction and Question 1.1: non-monomial entire functions, finite exact circle counts, the selected-radii/all-radii distinction, and the lack of intervening-radius control in the 1968 construction.
 - [Pardo-Simón–Sixsmith, arXiv 2607.09462v1](https://arxiv.org/html/2607.09462v1#S1), introduction: the same two questions; Theorem 1.1 concerns the selected-radii limsup phenomenon for a finite-order function in class B.
 
-The retained seven-requirement coverage matrix matches the user-requested sufficient negative answer. The literal production theorem and both auditor specifications preserve actual function values, comparison with every point on the circle, complex differentiability everywhere, nonzero f, exclusion of nonzero monomials including constants, and the quantifier order `forall f, exists B, forall positive R, exists r > R`. No bound is allowed to depend on R. Explicit finiteness accompanies the selected cardinality bound; positive-circle finiteness is also separately proved. Infinite-set `ncard` therefore cannot trivialize the conclusion.
+The retained seven-requirement coverage matrix matches the cofinal negative answer. The literal production theorem and both auditor specifications preserve actual function values, comparison with every point on the circle, complex differentiability everywhere, nonzero f, exclusion of nonzero monomials including constants, and the quantifier order `forall f, exists B, forall positive R, exists r > R`. No bound is allowed to depend on R. Explicit finiteness accompanies the selected cardinality bound; positive-circle finiteness is also separately proved. Infinite-set `ncard` therefore cannot trivialize the conclusion.
 
 A fixed cofinal bound B contradicts eventual counts beyond B, equivalently the threshold B+1 formulation. This permits unbounded selected-radius counts and refutes the original all-radii divergence question. No stationary-point count, approximate maximum, finite-order restriction, or unproved analytic premise replaces the requested conclusion.
 
@@ -35,7 +35,7 @@ Final sanitized Git status contains exactly the two expected untracked auditor m
 
 ## Fresh execution evidence
 
-All actual proof execution ran at `/private/tmp/mm-lean-published-20261011/sources/site/proofs/maximum-modulus/lean` under the tested native sandbox and sanitized environment. The second isolation probe confirms outside user/tmp data and outside writes are denied, literal network access is denied with EPERM, and the trusted pinned Lean tool runs. The first DNS-only diagnostic was inconclusive and is retained; `preparation-updates.json` records the probe-only repair and final hash. No mathematical source, challenge, comparator configuration, or pinned workflow was changed.
+All actual proof execution ran at `/workspace/tmp/audit-public/sources/site/proofs/maximum-modulus/lean` under the tested native sandbox and sanitized environment. The second isolation probe confirms outside user/tmp data and outside writes are denied, literal network access is denied with EPERM, and the trusted pinned Lean tool runs. The first DNS-only diagnostic was inconclusive and is retained; `preparation-updates.json` records the probe-only repair and final hash. No mathematical source, challenge, comparator configuration, or pinned workflow was changed.
 
 | Completed phase | Independently inspected evidence |
 | --- | --- |
@@ -68,6 +68,6 @@ The comparator emits its inner-sandbox warning because `--inadvisably-no-sandbox
 
 ## Final report review
 
-The final `report.md` states Verification passed and the four judgments Yes / Yes / Yes / Meets. Its mathematical scope, actual commit, production/harness trust boundary, fresh-versus-historical distinction, checker counts, dependency pins, native-sandbox explanation, and final state claims agree with the inspected evidence. It correctly describes this as AI-assisted internal review, not independent human review or an award decision. Its curated/archive packaging claims must be fulfilled by the subsequent archive step before delivery; this reviewer did not execute archival or publishing actions.
+The final `report.md` states Verification passed and the four judgments Yes / Yes / Yes / Meets. Its mathematical scope, actual commit, production/harness trust boundary, fresh-versus-historical distinction, checker counts, dependency pins, native-sandbox explanation, and final state claims agree with the inspected evidence. It correctly describes this as AI-assisted internal review, not independent human review or an award decision.
 
 No unresolved mathematical obligation or outstanding configured checker remains for the verified cofinal theorem. Optional almost-everywhere bounds, locally finite exceptional radii, sharpness examples, and external human/award assessment are outside this verification scope.

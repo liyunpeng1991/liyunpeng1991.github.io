@@ -48,9 +48,7 @@ The target theorem is unchanged. The radius bridge uses positive envelope deriva
 and a countable exceptional set, without claiming the optional stronger locally finite
 exceptional-radius theorem or an independent almost-everywhere 2k maximum estimate.
 
-The separate `continuation_expansion.tex` compiled successfully with the built-in LaTeX
-compiler. The original manuscript is unchanged. Earlier partial reports remain in
-`history/before-complete-continuation/`.
+The revised mathematical exposition is in `continuation_expansion.tex`.
 
 ## Versions, sources, and verification
 
@@ -62,11 +60,7 @@ The original problem sources and all-radii/selected-radii distinction are record
 `sources.md`. The theorem, definitions, quantifiers and proof chain received independent
 source reviews in `final-proof-review.md` and `continuation-formal-review.md`.
 
-Read `../logs/verification-summary.json` for executed clean build, per-source checks,
-axiom reports, sequential project kernel replays, and source/dependency/manuscript hashes.
-Read `../verification/prize-report.md` for the separate requested lean-verify workflow,
-its frozen local snapshot, independent statement challenge, and actual external-checker
-scope. These records are authoritative for completed checks; no pending check is a pass.
-
-Nothing was published, pushed, forked remotely, or submitted. The verification Git commit
-is a temporary local audit snapshot, not a published or submitted repository revision.
+The [published-source verification report](../verification/public-commit-report.md)
+records the completed build, source and axiom checks, kernel replays, and
+exported-proof comparison. The [historical report](../verification/prize-report.md)
+records the preceding audit separately.
