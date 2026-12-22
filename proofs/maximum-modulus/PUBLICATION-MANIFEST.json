@@ -197,8 +197,8 @@
       "bytes": 1918
     },
     "lean/README.md": {
-      "sha256": "6906e58595cf7d508877f87ccf5def3fc9120194d11da5f369ab5458589f360d",
-      "bytes": 4645
+      "sha256": "9009e3db811dc023f895773290e16c8e3639a71cc5a12fe21a686631f946d1ad",
+      "bytes": 4685
     },
     "lean/docs/continuation-formal-review.md": {
       "sha256": "bb00cb5d40ceb045223e0619a68fe4a64f5b5928d29600da2fb96abe8e3fbe8c",
@@ -1553,8 +1553,8 @@
       "bytes": 28125
     },
     "lean/verification/public-commit-report.md": {
-      "sha256": "651244427b1b1499bb67bad4c03890ec88e484bbe2022bf8bc666d4c967dbae3",
-      "bytes": 25474
+      "sha256": "803b0314f22c609e061ca25ac8cdd1b4b8655dd9794624647bca0b985f5cfeeb",
+      "bytes": 25750
     },
     "lean/verification/published-commit/audit/ComparatorChallenge.lean": {
       "sha256": "b51e5b557b2c057251c00629b327ca5417ecf91bc6319464c3097eece0c634bf",
